@@ -1,0 +1,17 @@
+.next
+node_modules
+dist
+coverage
+.env
+.env.local
+.env.*
+!.env.example
+.env.*.local
+*.log
+*.tsbuildinfo
+toolpilot-storage
+edge-*/
+test-output/
+.vercel/
+.agents/
+video-frame.html
